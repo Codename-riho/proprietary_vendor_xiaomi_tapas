@@ -1229,13 +1229,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_etc_mixer_paths_bengal_idp_india_xml",
-    soc_specific: true,
-    installed_location: "etc/mixer_paths_bengal_idp_india.xml",
-    symlink_target: "/vendor/etc/mixer_paths_bengal_idp.xml",
-}
-
-install_symlink {
     name: "vendor_etc_resourcemanager_xml",
     soc_specific: true,
     installed_location: "etc/resourcemanager.xml",
